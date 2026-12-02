@@ -126,7 +126,7 @@ Do not make Finnhub a hard dependency for the first working version.
 - **Neon** for Postgres
 - **Trigger.dev** for scheduled jobs
 - Python scoring service can be:
-  - deployed separately on Railway / Render / Fly.io, or
+  - deployed separately on Railway / Fly.io (not Render — InvestBest Render billing is retired), or
   - containerized and deployed wherever easiest
 
 ---
